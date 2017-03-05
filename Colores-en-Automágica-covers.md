@@ -5,7 +5,9 @@ black, blue, brown, cyan, darkgray, gray, green, lightgray, lime, magenta, olive
 # Porcentajes
 
 Ej: blue!20
+
 Ej: blue!20!black
+
 Ej: blue!20!black!30!green
 
 # Grises
