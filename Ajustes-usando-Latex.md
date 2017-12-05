@@ -1,4 +1,4 @@
-# Cómo alinear texto a la derecha
+## Cómo alinear texto a la derecha
 
 ```
 \begin{flushright}
@@ -6,7 +6,7 @@ TEXTO
 \end{flushright}
 ```
 
-# Cómo insertar una imagen
+## Cómo insertar una imagen
 
 ```
 \begin{figure}
