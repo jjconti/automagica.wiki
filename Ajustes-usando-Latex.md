@@ -23,6 +23,6 @@ Si en una página, antes de una nueva sección o capítulo, los párrafos se ven
 
 (útil para poemas)
 
-````
+```
 \setlength{\parindent}{0pt}
 ```
