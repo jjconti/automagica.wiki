@@ -19,3 +19,10 @@ Si en una página, antes de una nueva sección o capítulo, los párrafos se ven
 \end{figure}
 ```
 
+## Cómo evitar sangrado en la primera línea de un párrafo
+
+(útil para poemas)
+
+````
+\setlength{\parindent}{0pt}
+```
