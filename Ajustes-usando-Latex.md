@@ -26,3 +26,13 @@ Si en una página, antes de una nueva sección o capítulo, los párrafos se ven
 ```
 \setlength{\parindent}{0pt}
 ```
+
+## Cómo insertar una página en blanco
+
+(sin siquiera número de página)
+
+```
+\null
+\thispagestyle{empty}
+\newpage
+```
