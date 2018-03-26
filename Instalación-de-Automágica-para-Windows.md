@@ -38,7 +38,6 @@
 
 Desde C:\ .. \automagica-gui\python automagica.py
 
-![Automagica](C:\Users\Usuario\Downloads\automagica.png)
 ***
 ## Hasta este paso se pueden generar libros EPUB únicamente
 ## Para generar libros PDF se necesita instalar la librería pdflatex
